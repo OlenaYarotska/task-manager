@@ -2,7 +2,7 @@ import { useState } from "react";
 import { useDispatch } from "react-redux";
 import { LuCalendarDays } from "react-icons/lu";
 import { deleteTask, toggleTask } from "../../redux/tasks/tasksSlice";
-import { formatDate } from '../../helpers/formatDate';
+import { formatDate } from '../../helpers/FormatDate';
 import  Modal from "../Modal/Modal";
 import  TaskForm  from '../TaskForm/TaskForm';
 import css from './TaskItem.module.css';
