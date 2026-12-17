@@ -1,0 +1,86 @@
+.blockWrapper {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    align-items: center;
+    gap: 12px;
+    width: 100%;
+    padding: 0 0 8px 0;
+}
+
+.searchWrapper {
+    flex: 1;
+    min-width: 0;
+}
+
+.input {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid;
+    border-radius: 6px;
+    font-size: 14px;
+    background-color: var(--input-bg);
+    border-color: var(--input-border);
+    color: var(--text-primary);
+    transition: border-color 250ms ease;
+}
+
+.input:hover,
+.input:focus,
+.select:hover,
+.select:focus {
+    border-color: var(--primary-color);
+}
+
+.filtersWrapper {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    align-items: center;
+    gap: 10px;
+}
+
+.filtersHeading {
+    font-size: 14px;
+    font-weight: 500;
+    white-space: nowrap;
+    margin: 0;
+    color: var(--text-primary);
+}
+.select {
+    padding: 10px 12px;
+    border: 1px solid;
+    border-radius: 6px;
+    font-size: 14px;
+    background-color: var(--input-bg);
+    border-color: var(--input-border);
+    color: var(--text-primary);
+    cursor: pointer;
+    transition: border-color 250ms ease;
+}
+
+.buttonWrapper {
+    flex-shrink: 0;
+}
+
+
+.button {
+    padding: 10px 14px;
+    border-radius: 6px;
+    border: 1px solid;
+    background-color: var(--card-bg);
+    border-color: var(--focus-color);
+    color: var(--text-primary);
+    font-size: 14px;
+    font-weight: 500;
+    white-space: nowrap;
+    cursor: pointer;
+    transition: background-color 250ms ease,
+        border-color 250ms ease;
+}
+
+.button:hover,
+.button:focus-visible {
+    border-color: var(--primary-color);
+    background-color: var(--hover-bg);
+}

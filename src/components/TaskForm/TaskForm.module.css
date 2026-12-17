@@ -1,0 +1,162 @@
+.form {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    min-width: 0;
+    padding: 20px;
+    background-color: var(--card-bg);
+    border: 1px solid var(--border-color);
+    box-shadow: var(--shadow);
+    border-radius: 12px;
+}
+
+.form.editForm {
+    padding: 0;
+    border: none;
+    box-shadow: none;
+    background-color: transparent;
+}
+
+.heading {
+    font-size: 20px;
+    font-weight: 700;
+    margin-bottom: 20px;
+    color: var(--text-primary);
+}
+
+.label {
+    font-size: 14px;
+    font-weight: 500;
+    margin-bottom: 5px;
+    color: var(--text-primary);
+}
+
+.input {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid #ddd6d6;
+    border-radius: 6px;
+    font-size: 14px;
+    background-color: var(--input-bg);
+    border-color: var(--input-border);
+    color: var(--text-primary);
+    margin-bottom: 15px;
+    transition: border-color 250ms ease;
+}
+
+.textarea {
+    width: 100%;
+    height: 80px;
+    padding: 10px 12px;
+    border: 1px solid #ddd6d6;
+    border-radius: 6px;
+    font-size: 14px;
+    background-color: var(--input-bg);
+    border-color: var(--input-border);
+    color: var(--text-primary);
+    resize: vertical;
+    font-family: inherit;
+    line-height: 1.4;
+}
+
+.input::placeholder,
+.textarea::placeholder {
+    color: var(--placeholder-color);
+}
+
+.textarea::placeholder {
+    text-align: left;
+    opacity: 1;
+}
+
+.filters {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    margin-top: 15px;
+}
+
+.labelsRow,
+.selectsRow {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+    width: 100%;
+}
+
+.labelsRow label {
+    font-weight: 500;
+    color: var(--text-primary);
+}
+
+
+.selectsRow select {
+    width: 100%;
+    min-width: 0;
+    padding: 8px 10px;
+    border-radius: 6px;
+    border: 1px solid #ddd6d6;
+    background-color: var(--input-bg);
+    border-color: var(--input-border);
+    color: var(--text-primary);
+}
+.errorMessage {
+    color: var(--danger-color);
+}
+.dateWrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    margin-top: 15px;
+}
+
+.dateInput {
+    width: 100%;
+    min-width: 0;
+    padding: 10px 12px;
+    border: 1px solid;
+    border-radius: 6px;
+    font-family: inherit;
+    font-size: 14px;
+    background-color: var(--input-bg);
+    border-color: var(--input-border);
+    color: var(--text-primary);
+    cursor: pointer;
+    transition: border-color 250ms ease;
+}
+.input:hover,
+.input:focus,
+.textarea:hover,
+.textarea:focus,
+.selectsRow select:hover,
+.selectsRow select:focus,
+.dateInput:hover,
+.dateInput:focus {
+    border-color: var(--primary-color);
+}
+
+.dateInput:focus-visible {
+    outline: 2px solid #bfdbfe;
+    outline-offset: 2px;
+    outline-color: var(--focus-color);
+}
+
+.dateInput::-webkit-calendar-picker-indicator {
+    cursor: pointer;
+    opacity: 0.7;
+}
+
+.button {
+    margin-top: 20px;
+    width: 100%;
+    padding: 10px 15px;
+    border-radius: 6px;
+    border: none;
+    background-color: var(--primary-color);
+    color: #ffffff;
+    font-weight: 600;
+}
+.button:hover,
+.button:focus-visible {
+    background-color: var(--primary-hover);
+}

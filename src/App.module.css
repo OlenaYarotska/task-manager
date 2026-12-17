@@ -1,0 +1,99 @@
+.app {
+  max-width: 1600px;
+  width: calc(100% - 48px);
+  margin: 30px auto;
+  padding: 28px;
+
+  background-color: var(--app-bg);
+  border: 1px solid var(--border-color);
+  border-radius: 20px;
+  box-shadow: var(--shadow);
+}
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+
+  padding-bottom: 20px;
+  margin-bottom: 24px;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.headingWrapper {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+.heading {
+  font-size: 28px;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin: 0;
+}
+
+.icon {
+  width: 40px;
+  height: 40px;
+  color: var(--primary-color);
+  flex-shrink: 0;
+}
+
+.mainContent {
+  display: grid;
+  grid-template-columns: 320px minmax(0, 1fr);
+  gap: 20px;
+  align-items: start;
+  width: 100%;
+}
+.tasksContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  min-width: 0;
+  padding: 12px;
+
+  background-color: var(--card-bg);
+  border: 1px solid var(--border-color);
+  border-radius: 12px;
+}
+
+@media (max-width: 1200px) {
+  .app {
+    width: calc(100% - 32px);
+    margin: 20px auto;
+    padding: 20px;
+  }
+
+  .mainContent {
+    grid-template-columns: 280px minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 900px) {
+  .mainContent {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 480px) {
+  .app {
+    width: calc(100% - 16px);
+    margin: 8px auto;
+    padding: 12px;
+    border-radius: 12px;
+  }
+
+  .heading {
+    font-size: 22px;
+  }
+
+  .icon {
+    width: 30px;
+    height: 30px;
+  }
+
+  .headingWrapper {
+    gap: 10px;
+  }
+}

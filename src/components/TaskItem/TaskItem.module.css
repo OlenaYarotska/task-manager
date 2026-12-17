@@ -1,0 +1,248 @@
+.item {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    width: 100%;
+    padding: 16px 20px;
+    min-height: 80px;
+    border: 1px solid;
+    border-radius: 10px;
+    margin-bottom: 10px;
+    background-color: var(--card-bg);
+    border-color: var(--border-color);
+    box-shadow: var(--shadow);
+    transition: background-color 250ms ease,
+        border-color 250ms ease;
+}
+
+.checkboxBlock {
+    display: flex;
+    align-items: center;
+    flex-shrink: 0;
+}
+
+.checkbox {
+    appearance: none;
+    width: 20px;
+    height: 20px;
+    margin: 0;
+    border: 2px solid var(--checkbox-border);
+    border-radius: 6px;
+    background-color: transparent;
+    cursor: pointer;
+    display: grid;
+    place-content: center;
+    transition: background-color 250ms ease,
+        border-color 250ms ease;
+}
+
+.checkbox::before {
+    content: "";
+    width: 6px;
+    height: 12px;
+    border: solid #ffffff;
+    border-width: 0 2px 2px 0;
+    transform: rotate(45deg) scale(0);
+    transition: transform 150ms ease;
+}
+
+.checkbox:checked {
+    background-color: var(--checkbox-active);
+    border-color: var(--checkbox-active);
+}
+
+.checkbox:checked::before {
+    transform: rotate(45deg) scale(1);
+}
+
+.checkbox:hover {
+    border-color: var(--checkbox-active);
+}
+
+.checkbox:focus-visible {
+    outline: 3px solid;
+    outline-color: var(--checkbox-focus);
+    outline-offset: 3px;
+}
+
+.characteristicsBlock {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 180px 140px auto;
+    align-items: center;
+    gap: 16px;
+
+    flex: 1;
+    min-width: 0;
+}
+
+.textBlock {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    min-width: 0;
+}
+
+.title {
+    margin: 0;
+    font-size: 16px;
+    font-weight: 700;
+    color: var(--text-primary);
+    overflow-wrap: anywhere;
+}
+
+.description {
+    margin: 0;
+    font-size: 14px;
+    font-weight: 400;
+    color: var(--text-secondary);
+    overflow-wrap: anywhere;
+}
+
+.charsBlock {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    justify-items: center;
+    gap: 8px;
+}
+
+.dateBlock {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.dateIcon {
+    width: 18px;
+    height: 18px;
+    color: var(--text-muted);
+    flex-shrink: 0;
+}
+
+.dateText {
+    margin: 0;
+    font-size: 14px;
+    font-weight: 400;
+    color: var(--text-muted);
+    white-space: nowrap;
+}
+
+.buttonsBlock {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    flex-wrap: nowrap;
+    gap: 10px;
+}
+
+.category,
+.priority {
+    margin: 0;
+    padding: 6px 14px;
+    border-radius: 30px;
+    font-size: 13px;
+    font-weight: 500;
+    text-align: center;
+    white-space: nowrap;
+}
+
+/* Categories */
+
+.category.study {
+    background-color: var(--study-bg);
+    color: var(--study-text);
+}
+
+.category.personal {
+    background-color: var(--personal-bg);
+    color: var(--personal-text);
+}
+
+.category.work {
+    background-color: var(--work-bg);
+    color: var(--work-text);
+}
+
+.category.other {
+    background-color: var(--other-bg);
+    color: var(--other-text);
+}
+
+/* Priorities */
+
+.priority.high {
+    background-color: var(--high-bg);
+    color: var(--high-text);
+}
+
+.priority.medium {
+    background-color: var(--medium-bg);
+    color: var(--medium-text);
+}
+
+.priority.low {
+    background-color: var(--low-bg);
+    color: var(--low-text);
+}
+
+.editBtn,
+.deleteBtn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 10px 14px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 500;
+    white-space: nowrap;
+    cursor: pointer;
+    transition: background-color 250ms ease,
+        border-color 250ms ease;
+}
+.editBtn {
+    border: 1px solid;
+    background-color: var(--card-bg);
+    border-color: var(--input-border);
+    color: var(--text-primary);
+}
+
+.editBtn:hover {
+    background-color: var(--hover-bg);
+    border-color: var(--primary-color)
+}
+
+.deleteBtn {
+    background-color: var(--danger-bg);
+    border: 1px solid var(--danger-border);
+    color: var(--danger-color);
+}
+
+.deleteBtn:hover {
+    background-color: var(--danger-hover);
+    border-color: var(--danger-color);
+}
+
+.completed {
+    background-color: var(--completed-bg);
+    border-color: var(--completed-border);
+}
+
+.completed .title,
+.completed .description {
+    text-decoration: line-through;
+    color: var(--text-secondary);
+}
+
+/* Modal */
+.modalBlock {
+    width: 100%;
+    padding: 30px;
+}
+
+.modalHeader {
+    color: var(--text-primary);
+    font-size: 24px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
